@@ -5,7 +5,7 @@
 I turn marketing data into business decisions.
 
 - 💼 **Marketing Analyst Executive**: campaign reporting, KPI tracking and insights for marketing teams
-- 🎓 **BBA (2023)** · Incoming **Master of Business Analytics, Sunway University** (Sept 2027)
+- 🎓 **BBA (2023)** 
 - 📚 **Currently learning:** Statistics → SQL → Python → Power BI → Machine Learning
 - 🎯 **Goal:** Business Analyst role in marketing and commercial analytics
 
